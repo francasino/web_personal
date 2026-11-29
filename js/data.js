@@ -97,7 +97,7 @@ const siteData = {
       }
     ],
     metrics: [
-      { id: "citations", val: 9351, prefix: "+", labelEn: "Citations", labelEs: "Citas" },
+      { id: "citations", val: 9376, prefix: "+", labelEn: "Citations", labelEs: "Citas" },
       { id: "hindex", val: 35, prefix: "", labelEn: "h-index", labelEs: "Índice h" },
       { id: "i10", val: 59, prefix: "", labelEn: "i10-index", labelEs: "Índice i10" },
       { id: "publications", val: 81, prefix: "+", labelEn: "Publications", labelEs: "Publicaciones" },
