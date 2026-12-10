@@ -1,6 +1,6 @@
 # Dr. Fran Casino — Research Portfolio
 
-[![Deploy](https://img.shields.io/badge/Deploy-GitHub%20Pages-blue?logo=github)](https://francasino.github.io/web_personal/)
+[![Deploy](https://img.shields.io/badge/Deploy-GitHub%20Pages-blue?logo=github)](https://francasino.org/)
 [![No build step](https://img.shields.io/badge/Build-none-brightgreen)](#stack)
 [![Bilingual](https://img.shields.io/badge/Languages-EN%20%7C%20ES-blue)](#bilingual-content)
 [![Accessibility](https://img.shields.io/badge/Accessibility-WCAG%202.2%20AA-gold)](#accessibility)
@@ -25,9 +25,9 @@ Navigation: the header **Levels** button (or `M`) opens a full-screen level map 
 
 ## Verified metrics
 
-Google Scholar profile `YzfuK8AAAAAJ` (checked November 2026):
+Google Scholar profile `YzfuK8AAAAAJ` (checked December 2026):
 
-- 9,351 citations
+- 9,470 citations
 - h-index 35
 - i10-index 59
 - 81 publications
@@ -94,7 +94,7 @@ No build step is required.
 
 ## Deployment
 
-Pushing to `main` triggers `.github/workflows/deploy.yml`, which publishes the repository root to GitHub Pages at <https://francasino.github.io/web_personal/>. Enable **Settings → Pages → Source: GitHub Actions** once per repository.
+Pushing to `main` triggers `.github/workflows/deploy.yml`, which publishes the repository root to GitHub Pages at <https://francasino.org/>. Enable **Settings → Pages → Source: GitHub Actions** once per repository.
 
 ## Photography
 

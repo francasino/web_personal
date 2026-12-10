@@ -1,6 +1,6 @@
 /**
  * Dr. Fran Casino — research portfolio data store
- * Verified against Google Scholar (user=YzfuK8AAAAAJ, November 2026),
+ * Verified against Google Scholar (user=YzfuK8AAAAAJ, December 2026),
  * the CVN FECYT record (May 2026) and github.com/francasino.
  * Bilingual content: EN / ES.
  */
@@ -43,7 +43,7 @@ const siteData = {
         id: "scholar",
         name: "Google Scholar",
         url: "https://scholar.google.com/citations?user=YzfuK8AAAAAJ&hl=en",
-        metric: "9,351 citations · h-index 35",
+        metric: "9,470 citations · h-index 35",
         tag: "Verified"
       },
       {
@@ -97,7 +97,7 @@ const siteData = {
       }
     ],
     metrics: [
-      { id: "citations", val: 9456, prefix: "+", labelEn: "Citations", labelEs: "Citas" },
+      { id: "citations", val: 9470, prefix: "+", labelEn: "Citations", labelEs: "Citas" },
       { id: "hindex", val: 35, prefix: "", labelEn: "h-index", labelEs: "Índice h" },
       { id: "i10", val: 59, prefix: "", labelEn: "i10-index", labelEs: "Índice i10" },
       { id: "publications", val: 81, prefix: "+", labelEn: "Publications", labelEs: "Publicaciones" },

@@ -1,0 +1,36 @@
+# Dr. Fran Casino (Francisco José Casino Cembellín)
+
+> Official academic website and research portfolio of Dr. Fran Casino, Ramón y Cajal Senior Researcher and Lecturer at Universitat Rovira i Virgili (URV), Tarragona, Spain.
+
+- Website: https://francasino.org/
+- Email: franciscojose.casino@urv.cat
+- Affiliation: Departament d'Enginyeria Informàtica i Matemàtiques (DEIM), ASCLEPIUS Research Group, Universitat Rovira i Virgili (URV), Tarragona, Spain
+- Recognitions: Ramón y Cajal Fellow (RYC2021-031024-I), IEEE Senior Member, Stanford/Elsevier World's Top 2% Scientist (single-year since 2021; career-long since 2026), Premi Joan Pedro i Gallego 2025 (URV), Extraordinary Doctorate Award (URV, 2017)
+
+## Research Areas
+
+- Cybersecurity & Digital Forensics (malware deobfuscation, encrypted traffic classification, verifiable chain of custody)
+- Blockchain & Decentralized Systems (supply chain traceability, blockchain mutability, smart contracts)
+- Cognitive Security & AI (misinformation defense, adversarial ML, LLM security)
+- Privacy-Enhancing Technologies & Recommender Systems
+
+## Bibliometrics (Google Scholar, December 2026)
+
+- Citations: 9,470+
+- h-index: 35
+- i10-index: 59
+- Publications: 81+ (41 journal articles with 22 in Q1, 37 conference papers, 3 book chapters)
+
+## Verified Academic & Public Profiles
+
+- [Google Scholar](https://scholar.google.com/citations?user=YzfuK8AAAAAJ)
+- [ORCID](https://orcid.org/0000-0003-4296-2876)
+- [Scopus](https://www.scopus.com/authid/detail.uri?authorId=56022479700)
+- [Web of Science / ResearcherID](https://www.webofscience.com/wos/author/record/AAB-7833-2021)
+- [DBLP](https://dblp.org/pid/139/4352)
+- [ResearchGate](https://www.researchgate.net/profile/Fran-Casino)
+- [URV Ramón y Cajal Profile](https://www.urv.cat/en/research/support/programmes/ramon-y-cajal/casino/)
+- [CVN FECYT](https://editor.cvn.fecyt.es/editor/cvnOnline/0000-0003-4296-2876)
+- [GitHub](https://github.com/francasino)
+- [LinkedIn](https://www.linkedin.com/in/fran-casino-212783133/)
+- [Kizuna Global](https://kizunaglobal.org)

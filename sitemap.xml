@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://francasino.org/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://francasino.org/assets/ucami-2024.jpg</image:loc>
+      <image:title>Dr. Fran Casino — Keynote at UCAmI 2024, Ulster University</image:title>
+      <image:caption>Dr. Fran Casino delivering a keynote presentation on Ambient Assisted Living and LLMs at Ulster University, Belfast.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://francasino.org/assets/consell-social-2025.jpg</image:loc>
+      <image:title>Dr. Fran Casino — Premi Joan Pedro i Gallego, URV 2025</image:title>
+      <image:caption>Ceremony of the Premi Joan Pedro i Gallego a l'impacte social de la recerca at Universitat Rovira i Virgili, Tarragona.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://francasino.org/assets/keynote-defense.jpg</image:loc>
+      <image:title>Dr. Fran Casino — Enterprise Defense Strategies Keynote</image:title>
+      <image:caption>Dr. Fran Casino presenting enterprise cybersecurity defense and governance strategies.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://francasino.org/assets/c1b3rwall-2024.jpg</image:loc>
+      <image:title>Dr. Fran Casino — C1B3RWALL 2024, Escuela Nacional de Policía</image:title>
+      <image:caption>Dr. Fran Casino presenting the HEROES European project and OSINT strategies at C1B3RWALL 2024, Ávila.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://francasino.org/assets/ursi.jpg</image:loc>
+      <image:title>Dr. Fran Casino — URSI 2025, Tarragona</image:title>
+      <image:caption>CONDOR project team at the URSI National Symposium in Tarragona.</image:caption>
+    </image:image>
+  </url>
+</urlset>
