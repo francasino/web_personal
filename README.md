@@ -7,7 +7,7 @@
 
 Personal site of **Dr. Fran Casino (Francisco José Casino Cembellín)** — Ramón y Cajal Senior Researcher & Lecturer at the Department of Computer Engineering and Mathematics (DEIM), **Universitat Rovira i Virgili (URV)**, Tarragona.
 
-The site is an interactive research portfolio: a visitor enters a "level 00" hero and moves through seven levels via the level map, the header, or the next-level links. Each level has a single purpose and a compact, accessible layout.
+The site is an interactive research portfolio: a visitor enters a "level 00" hero and moves through eight levels via the level map, the header, or the next-level links. Each level has a single purpose and a compact, accessible layout.
 
 ## Levels
 
@@ -16,10 +16,11 @@ The site is an interactive research portfolio: a visitor enters a "level 00" her
 | 01 | Profile | Wide award photograph, biography, honors, profile links (Scholar, ORCID, CVN, Scopus, ResearchGate, GitHub) |
 | 02 | Research | Four research lines with topic chips |
 | 03 | Publications | Verified Google Scholar band, CVN summary, 30 selected papers with search, domain filters (incl. systems) and 10-per-page pagination, abstracts, BibTeX copy |
-| 04 | Projects | Featured EU/national projects (SAFEHORIZON, LAZARUS, HEROES, CTC, LOCARD, ECEAAS) + 12-project archive + animated GitHub repository tree |
-| 05 | Archive | Four authentic event photographs, full-size lightbox |
-| 06 | Community | Kizuna Global — social resilience and digital inclusion |
-| 07 | Contact | Direct email with copy + mailto, public profiles |
+| 04 | Literature | Featured book *La Salud Mental de los Vampiros* with cover, bilingual description, Amazon link and charitable note that all proceeds go entirely to Kizuna Global |
+| 05 | Projects | Featured EU/national projects (SAFEHORIZON, LAZARUS, HEROES, CTC, LOCARD, ECEAAS) + 12-project archive + animated GitHub repository tree |
+| 06 | Archive | Four authentic event photographs, full-size lightbox |
+| 07 | Community | Kizuna Global — social resilience and digital inclusion |
+| 08 | Contact | Direct email with copy + mailto, public profiles |
 
 Navigation: the header **Levels** button (or `M`) opens a full-screen level map with arrow-key navigation and a focus trap; `Esc` closes it. Each level ends with a link to the next one.
 
@@ -41,11 +42,11 @@ Recognition: Stanford/Elsevier **Top 2%** — single-year since 2021 and career-
 Static HTML + CSS + vanilla JavaScript. No framework, no bundler, no dependencies, no audio.
 
 ```
-index.html                   Markup: masthead, hero, 7 levels, dialogs
+index.html                   Markup: masthead, hero, 8 levels, dialogs
 css/styles.css               Design system: dark / light themes, level and repository-tree styles
-js/data.js                   Bilingual content store (profile, 30 publications, projects, repository tree)
+js/data.js                   Bilingual content store (profile, 30 publications, literature, projects, repository tree)
 js/main.js                   Renderers, i18n, level map, scrollspy, filters, pagination, lightbox, canvas
-assets/                      Local photographs used by the Profile and Archive levels
+assets/                      Local photographs and book cover used by the Profile, Literature and Archive levels
 scripts/fetch_scholar.js     Metrics updater (Node)
 scripts/fetch_scholar.py     Metrics updater (Python)
 .github/workflows/           GitHub Pages deploy + weekly metrics update

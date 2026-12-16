@@ -235,7 +235,7 @@
         "name": "Dr. Fran Casino — Cybersecurity, Digital Forensics & Blockchain",
         "description": "Official academic profile, publications, funded European and national projects, open-source repositories, and contact links of Dr. Fran Casino.",
         "dateCreated": "2026-11-17",
-        "dateModified": "2026-12-10",
+        "dateModified": "2026-12-16",
         "inLanguage": ["en", "es"],
         "primaryImageOfPage": { "@id": "https://francasino.org/#primaryimage" },
         "mainEntity": { "@id": "https://francasino.org/#person" },
@@ -327,6 +327,17 @@
             }
           }
         ]
+      },
+      {
+        "@type": "Book",
+        "@id": "https://francasino.org/#book-salud-mental-vampiros",
+        "name": "La Salud Mental de los Vampiros",
+        "author": { "@id": "https://francasino.org/#person" },
+        "image": "https://francasino.org/assets/book-salud-mental-vampiros.jpg",
+        "description": "A work exploring emotional well-being, psychological burnout, and mental health through an approachable, critical, and metaphorical lens. All proceeds from the purchase of the book go entirely to the social work carried out by Kizuna Global.",
+        "inLanguage": "es",
+        "genre": "Mental health",
+        "url": "https://www.amazon.es/SALUD-MENTAL-LOS-VAMPIROS/dp/B0HTQSHJH1/ref=tmm_pap_swatch_0#detailBullets_feature_div"
       }
     ]
   }
@@ -378,22 +389,27 @@
         <span class="light-node__dot"></span>
         <span class="light-node__label">03 Publications</span>
       </a>
-      <a href="#room-projects" class="light-node" data-room="room-projects" aria-label="Projects" title="04 Projects">
+      <a href="#room-literature" class="light-node" data-room="room-literature" aria-label="Literature"
+        title="04 Literature">
         <span class="light-node__dot"></span>
-        <span class="light-node__label">04 Projects</span>
+        <span class="light-node__label">04 Literature</span>
       </a>
-      <a href="#room-archive" class="light-node" data-room="room-archive" aria-label="Archive" title="05 Archive">
+      <a href="#room-projects" class="light-node" data-room="room-projects" aria-label="Projects" title="05 Projects">
         <span class="light-node__dot"></span>
-        <span class="light-node__label">05 Archive</span>
+        <span class="light-node__label">05 Projects</span>
+      </a>
+      <a href="#room-archive" class="light-node" data-room="room-archive" aria-label="Archive" title="06 Archive">
+        <span class="light-node__dot"></span>
+        <span class="light-node__label">06 Archive</span>
       </a>
       <a href="#room-trajectory" class="light-node" data-room="room-trajectory" aria-label="Community"
-        title="06 Community">
+        title="07 Community">
         <span class="light-node__dot"></span>
-        <span class="light-node__label">06 Community</span>
+        <span class="light-node__label">07 Community</span>
       </a>
-      <a href="#room-contact" class="light-node" data-room="room-contact" aria-label="Contact" title="07 Contact">
+      <a href="#room-contact" class="light-node" data-room="room-contact" aria-label="Contact" title="08 Contact">
         <span class="light-node__dot"></span>
-        <span class="light-node__label">07 Contact</span>
+        <span class="light-node__label">08 Contact</span>
       </a>
     </div>
   </div>
@@ -492,21 +508,26 @@
                 data-i18n="roomPublications">Publications</span><span class="menu__desc"
                 data-i18n="indexPublicationsMeta">Peer-reviewed work</span><span class="menu__arrow"
                 aria-hidden="true">→</span></a></li>
+          <li><a href="#room-literature" class="menu__link" data-menu-room="room-literature"><span
+                class="menu__num mono">04</span><span class="menu__name"
+                data-i18n="roomLiterature">Literature</span><span class="menu__desc"
+                data-i18n="indexLiteratureMeta">Book &amp; outreach</span><span class="menu__arrow"
+                aria-hidden="true">→</span></a></li>
           <li><a href="#room-projects" class="menu__link" data-menu-room="room-projects"><span
-                class="menu__num mono">04</span><span class="menu__name" data-i18n="roomProjects">Projects</span><span
+                class="menu__num mono">05</span><span class="menu__name" data-i18n="roomProjects">Projects</span><span
                 class="menu__desc" data-i18n="indexProjectsMeta">EU &amp; national funding</span><span
                 class="menu__arrow" aria-hidden="true">→</span></a></li>
           <li><a href="#room-archive" class="menu__link" data-menu-room="room-archive"><span
-                class="menu__num mono">05</span><span class="menu__name" data-i18n="roomArchive">Archive</span><span
+                class="menu__num mono">06</span><span class="menu__name" data-i18n="roomArchive">Archive</span><span
                 class="menu__desc" data-i18n="indexArchiveMeta">Photographs</span><span class="menu__arrow"
                 aria-hidden="true">→</span></a></li>
           <li><a href="#room-trajectory" class="menu__link" data-menu-room="room-trajectory"><span
-                class="menu__num mono">06</span><span class="menu__name"
+                class="menu__num mono">07</span><span class="menu__name"
                 data-i18n="roomTrajectory">Community</span><span class="menu__desc"
                 data-i18n="indexTrajectoryMeta">Kizuna Global</span><span class="menu__arrow"
                 aria-hidden="true">→</span></a></li>
           <li><a href="#room-contact" class="menu__link" data-menu-room="room-contact"><span
-                class="menu__num mono">07</span><span class="menu__name" data-i18n="roomContact">Contact</span><span
+                class="menu__num mono">08</span><span class="menu__name" data-i18n="roomContact">Contact</span><span
                 class="menu__desc" data-i18n="indexContactMeta">Email &amp; profiles</span><span class="menu__arrow"
                 aria-hidden="true">→</span></a></li>
         </ol>
@@ -542,7 +563,7 @@
 
         <nav class="hero__index" aria-label="Level directory">
           <p class="eyebrow eyebrow--plain"><span data-i18n="heroMenuLabel">Level directory</span><span
-              class="mono">01—07</span></p>
+              class="mono">01—08</span></p>
           <ol>
             <li><a href="#room-profile" class="index-link"><span class="index-link__num mono">01</span><span
                   class="index-link__name" data-i18n="roomProfile">Profile</span><span class="index-link__meta"
@@ -556,19 +577,23 @@
                   class="index-link__name" data-i18n="roomPublications">Publications</span><span
                   class="index-link__meta" data-i18n="indexPublicationsMeta">Peer-reviewed work</span><span
                   class="index-link__arrow" aria-hidden="true">→</span></a></li>
-            <li><a href="#room-projects" class="index-link"><span class="index-link__num mono">04</span><span
+            <li><a href="#room-literature" class="index-link"><span class="index-link__num mono">04</span><span
+                  class="index-link__name" data-i18n="roomLiterature">Literature</span><span class="index-link__meta"
+                  data-i18n="indexLiteratureMeta">Book &amp; outreach</span><span class="index-link__arrow"
+                  aria-hidden="true">→</span></a></li>
+            <li><a href="#room-projects" class="index-link"><span class="index-link__num mono">05</span><span
                   class="index-link__name" data-i18n="roomProjects">Projects</span><span class="index-link__meta"
                   data-i18n="indexProjectsMeta">EU &amp; national funding</span><span class="index-link__arrow"
                   aria-hidden="true">→</span></a></li>
-            <li><a href="#room-archive" class="index-link"><span class="index-link__num mono">05</span><span
+            <li><a href="#room-archive" class="index-link"><span class="index-link__num mono">06</span><span
                   class="index-link__name" data-i18n="roomArchive">Archive</span><span class="index-link__meta"
                   data-i18n="indexArchiveMeta">Photographs</span><span class="index-link__arrow"
                   aria-hidden="true">→</span></a></li>
-            <li><a href="#room-trajectory" class="index-link"><span class="index-link__num mono">06</span><span
+            <li><a href="#room-trajectory" class="index-link"><span class="index-link__num mono">07</span><span
                   class="index-link__name" data-i18n="roomTrajectory">Community</span><span class="index-link__meta"
                   data-i18n="indexTrajectoryMeta">Kizuna Global</span><span class="index-link__arrow"
                   aria-hidden="true">→</span></a></li>
-            <li><a href="#room-contact" class="index-link"><span class="index-link__num mono">07</span><span
+            <li><a href="#room-contact" class="index-link"><span class="index-link__num mono">08</span><span
                   class="index-link__name" data-i18n="roomContact">Contact</span><span class="index-link__meta"
                   data-i18n="indexContactMeta">Email &amp; profiles</span><span class="index-link__arrow"
                   aria-hidden="true">→</span></a></li>
@@ -809,9 +834,38 @@
         </nav>
 
         <footer class="room__foot">
-          <a class="next-room" href="#room-projects">
+          <a class="next-room" href="#room-literature">
             <span class="next-room__label mono" data-i18n="nextRoom">Next level</span>
             <span class="next-room__name"><span class="mono">04</span> <span
+                data-i18n="roomLiterature">Literature</span></span>
+            <span class="next-room__arrow" aria-hidden="true">→</span>
+          </a>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ═══════════ 04 · LITERATURE ═══════════ -->
+    <section class="room room--literature" id="room-literature" aria-labelledby="roomLiteratureTitle">
+      <div class="container">
+        <header class="room__head reveal">
+          <span class="room__num mono" aria-hidden="true">04</span>
+          <div class="room__head-main">
+            <p class="eyebrow" data-i18n="r4Kicker">Level 04 — Literature</p>
+            <h2 class="room__title" id="roomLiteratureTitle" tabindex="-1" data-i18n="r4Title">Literature &amp; derived
+              works</h2>
+            <p class="room__lede" data-i18n="literatureLede">Literary works, essays and outreach publications born from
+              the social, psycho-educational and cultural activity of Kizuna Global members.</p>
+          </div>
+          <button type="button" class="btn btn--ghost btn--small js-open-menu"><span data-i18n="roomMap">Level
+              map</span></button>
+        </header>
+
+        <div class="literature" id="literatureList"></div>
+
+        <footer class="room__foot">
+          <a class="next-room" href="#room-projects">
+            <span class="next-room__label mono" data-i18n="nextRoom">Next level</span>
+            <span class="next-room__name"><span class="mono">05</span> <span
                 data-i18n="roomProjects">Projects</span></span>
             <span class="next-room__arrow" aria-hidden="true">→</span>
           </a>
@@ -819,14 +873,14 @@
       </div>
     </section>
 
-    <!-- ═══════════ 04 · PROJECTS ═══════════ -->
+    <!-- ═══════════ 05 · PROJECTS ═══════════ -->
     <section class="room room--projects" id="room-projects" aria-labelledby="roomProjectsTitle">
       <div class="container">
         <header class="room__head reveal">
-          <span class="room__num mono" aria-hidden="true">04</span>
+          <span class="room__num mono" aria-hidden="true">05</span>
           <div class="room__head-main">
-            <p class="eyebrow" data-i18n="r4Kicker">Level 04 — Funded research</p>
-            <h2 class="room__title" id="roomProjectsTitle" tabindex="-1" data-i18n="r4Title">Projects &amp; grants</h2>
+            <p class="eyebrow" data-i18n="r5Kicker">Level 05 — Funded research</p>
+            <h2 class="room__title" id="roomProjectsTitle" tabindex="-1" data-i18n="r5Title">Projects &amp; grants</h2>
           </div>
           <button type="button" class="btn btn--ghost btn--small js-open-menu"><span data-i18n="roomMap">Level
               map</span></button>
@@ -865,7 +919,7 @@
         <footer class="room__foot">
           <a class="next-room" href="#room-archive">
             <span class="next-room__label mono" data-i18n="nextRoom">Next level</span>
-            <span class="next-room__name"><span class="mono">05</span> <span
+            <span class="next-room__name"><span class="mono">06</span> <span
                 data-i18n="roomArchive">Archive</span></span>
             <span class="next-room__arrow" aria-hidden="true">→</span>
           </a>
@@ -873,14 +927,14 @@
       </div>
     </section>
 
-    <!-- ═══════════ 05 · ARCHIVE ═══════════ -->
+    <!-- ═══════════ 06 · ARCHIVE ═══════════ -->
     <section class="room room--archive" id="room-archive" aria-labelledby="roomArchiveTitle">
       <div class="container">
         <header class="room__head reveal">
-          <span class="room__num mono" aria-hidden="true">05</span>
+          <span class="room__num mono" aria-hidden="true">06</span>
           <div class="room__head-main">
-            <p class="eyebrow" data-i18n="r5Kicker">Level 05 — Visual archive</p>
-            <h2 class="room__title" id="roomArchiveTitle" tabindex="-1" data-i18n="r5Title">Photographs</h2>
+            <p class="eyebrow" data-i18n="r6Kicker">Level 06 — Visual archive</p>
+            <h2 class="room__title" id="roomArchiveTitle" tabindex="-1" data-i18n="r6Title">Photographs</h2>
           </div>
           <button type="button" class="btn btn--ghost btn--small js-open-menu"><span data-i18n="roomMap">Level
               map</span></button>
@@ -914,7 +968,7 @@
         <footer class="room__foot">
           <a class="next-room" href="#room-trajectory">
             <span class="next-room__label mono" data-i18n="nextRoom">Next level</span>
-            <span class="next-room__name"><span class="mono">06</span> <span
+            <span class="next-room__name"><span class="mono">07</span> <span
                 data-i18n="roomTrajectory">Community</span></span>
             <span class="next-room__arrow" aria-hidden="true">→</span>
           </a>
@@ -922,14 +976,14 @@
       </div>
     </section>
 
-    <!-- ═══════════ 06 · COMMUNITY ═══════════ -->
+    <!-- ═══════════ 07 · COMMUNITY ═══════════ -->
     <section class="room room--trajectory" id="room-trajectory" aria-labelledby="roomTrajectoryTitle">
       <div class="container">
         <header class="room__head reveal">
-          <span class="room__num mono" aria-hidden="true">06</span>
+          <span class="room__num mono" aria-hidden="true">07</span>
           <div class="room__head-main">
-            <p class="eyebrow" data-i18n="r6Kicker">Level 06 — Community</p>
-            <h2 class="room__title" id="roomTrajectoryTitle" tabindex="-1" data-i18n="r6Title">Kizuna Global</h2>
+            <p class="eyebrow" data-i18n="r7Kicker">Level 07 — Community</p>
+            <h2 class="room__title" id="roomTrajectoryTitle" tabindex="-1" data-i18n="r7Title">Kizuna Global</h2>
           </div>
           <button type="button" class="btn btn--ghost btn--small js-open-menu"><span data-i18n="roomMap">Level
               map</span></button>
@@ -953,7 +1007,7 @@
         <footer class="room__foot">
           <a class="next-room" href="#room-contact">
             <span class="next-room__label mono" data-i18n="nextRoom">Next level</span>
-            <span class="next-room__name"><span class="mono">07</span> <span
+            <span class="next-room__name"><span class="mono">08</span> <span
                 data-i18n="roomContact">Contact</span></span>
             <span class="next-room__arrow" aria-hidden="true">→</span>
           </a>
@@ -961,14 +1015,14 @@
       </div>
     </section>
 
-    <!-- ═══════════ 07 · CONTACT ═══════════ -->
+    <!-- ═══════════ 08 · CONTACT ═══════════ -->
     <section class="room room--contact" id="room-contact" aria-labelledby="roomContactTitle">
       <div class="container">
         <header class="room__head reveal">
-          <span class="room__num mono" aria-hidden="true">07</span>
+          <span class="room__num mono" aria-hidden="true">08</span>
           <div class="room__head-main">
-            <p class="eyebrow" data-i18n="r7Kicker">Level 07 — Contact</p>
-            <h2 class="room__title" id="roomContactTitle" tabindex="-1" data-i18n="r7Title">Get in touch</h2>
+            <p class="eyebrow" data-i18n="r8Kicker">Level 08 — Contact</p>
+            <h2 class="room__title" id="roomContactTitle" tabindex="-1" data-i18n="r8Title">Get in touch</h2>
           </div>
           <button type="button" class="btn btn--ghost btn--small js-open-menu"><span data-i18n="roomMap">Level
               map</span></button>
@@ -1030,6 +1084,7 @@
           rel="noopener noreferrer">LinkedIn</a>
         <a href="https://github.com/francasino" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://kizunaglobal.org" target="_blank" rel="noopener noreferrer">Kizuna</a>
+        <a href="#room-literature" data-i18n="roomLiterature">Literature</a>
         <a href="#room-contact" data-i18n="roomContact">Contact</a>
       </nav>
       <p class="footer__note mono"><span data-i18n="footerNote">© 2026 Dr. Fran Casino. All rights reserved.</span></p>

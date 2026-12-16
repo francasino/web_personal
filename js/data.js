@@ -867,6 +867,25 @@ const siteData = {
     },
   ],
 
+  literature: [
+    {
+      id: "salud-mental-vampiros",
+      title: "La Salud Mental de los Vampiros",
+      author: "Fran Casino",
+      cover: "assets/book-salud-mental-vampiros.jpg",
+      coverWidth: 1000,
+      coverHeight: 1499,
+      categoryEn: "Mental Health & Outreach",
+      categoryEs: "Salud Mental y Divulgación",
+      descEn: "A work exploring emotional well-being, psychological burnout, and mental health through an approachable, critical, and metaphorical lens. Aligned with Kizuna Global's mission, it invites reflection on self-care, empathy, and resilience in the face of modern pressures.",
+      descEs: "Una obra que aborda el bienestar emocional, el desgaste psicológico y la salud mental desde una perspectiva cercana, crítica y metafórica. En sintonía con los valores de Kizuna Global, invita a reflexionar sobre el autocuidado, la empatía y la resiliencia frente a las presiones del mundo contemporáneo.",
+      proceedsEn: "Charitable purpose: all proceeds from the purchase of this book go entirely to the social work carried out by Kizuna Global.",
+      proceedsEs: "Fines solidarios: el dinero recaudado por la compra del libro se destina íntegramente a la obra social realizada por Kizuna Global.",
+      amazonUrl: "https://www.amazon.es/SALUD-MENTAL-LOS-VAMPIROS/dp/B0HTQSHJH1/ref=tmm_pap_swatch_0#detailBullets_feature_div",
+      kizunaUrl: "https://kizunaglobal.org"
+    }
+  ],
+
   repoTree: {
     handle: "@francasino",
     url: "https://github.com/francasino?tab=repositories",

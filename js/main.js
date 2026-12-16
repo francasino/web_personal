@@ -41,10 +41,11 @@
     { id: "room-profile", num: "01", en: "Profile", es: "Perfil" },
     { id: "room-research", num: "02", en: "Research", es: "Investigación" },
     { id: "room-publications", num: "03", en: "Publications", es: "Publicaciones" },
-    { id: "room-projects", num: "04", en: "Projects", es: "Proyectos" },
-    { id: "room-archive", num: "05", en: "Archive", es: "Archivo" },
-    { id: "room-trajectory", num: "06", en: "Community", es: "Comunidad" },
-    { id: "room-contact", num: "07", en: "Contact", es: "Contacto" }
+    { id: "room-literature", num: "04", en: "Literature", es: "Literatura" },
+    { id: "room-projects", num: "05", en: "Projects", es: "Proyectos" },
+    { id: "room-archive", num: "06", en: "Archive", es: "Archivo" },
+    { id: "room-trajectory", num: "07", en: "Community", es: "Comunidad" },
+    { id: "room-contact", num: "08", en: "Contact", es: "Contacto" }
   ];
 
   const i18n = {
@@ -60,6 +61,7 @@
       roomProfile: "Profile",
       roomResearch: "Research",
       roomPublications: "Publications",
+      roomLiterature: "Literature",
       roomProjects: "Projects",
       roomArchive: "Archive",
       roomTrajectory: "Community",
@@ -67,6 +69,7 @@
       indexProfileMeta: "Biography & honors",
       indexResearchMeta: "Main research lines",
       indexPublicationsMeta: "Peer-reviewed work",
+      indexLiteratureMeta: "Book & outreach",
       indexProjectsMeta: "EU & national funding",
       indexArchiveMeta: "Photographs",
       indexTrajectoryMeta: "Kizuna Global",
@@ -122,8 +125,15 @@
       prevPage: "Previous 10",
       nextPage: "Next 10",
       publicationPages: "Publication pages",
-      r4Kicker: "Level 04 — Funded research",
-      r4Title: "Projects & grants",
+      r4Kicker: "Level 04 — Literature",
+      r4Title: "Literature & derived works",
+      literatureLede: "Literary works, essays and outreach publications born from the social, psycho-educational and cultural activity of Kizuna Global members.",
+      literatureFeatured: "Featured book",
+      literatureBy: "Author",
+      literatureAmazon: "View & get it on Amazon",
+      literatureKizuna: "Kizuna Global",
+      r5Kicker: "Level 05 — Funded research",
+      r5Title: "Projects & grants",
       projectFilterLabel: "Filter projects",
       filterAllProjects: "All projects",
       filterEu: "European",
@@ -138,18 +148,18 @@
       repoBrowse: "Browse all repositories",
       repoOpen: "Open repository",
       repoStars: "stars",
-      r5Kicker: "Level 05 — Visual archive",
-      r5Title: "Photographs",
+      r6Kicker: "Level 06 — Visual archive",
+      r6Title: "Photographs",
       openImage: "Open image",
       closeImage: "Close image",
       previousImage: "Previous image",
       nextImage: "Next image",
-      r6Kicker: "Level 06 — Community",
-      r6Title: "Kizuna Global",
+      r7Kicker: "Level 07 — Community",
+      r7Title: "Kizuna Global",
       kizunaKicker: "Collaboration with a non-profit",
       visitKizuna: "Visit kizunaglobal.org",
-      r7Kicker: "Level 07 — Contact",
-      r7Title: "Get in touch",
+      r8Kicker: "Level 08 — Contact",
+      r8Title: "Get in touch",
       directEmail: "Direct email",
       copyEmail: "Copy address",
       sendEmail: "Open mail app",
@@ -175,6 +185,7 @@
       roomProfile: "Perfil",
       roomResearch: "Investigación",
       roomPublications: "Publicaciones",
+      roomLiterature: "Literatura",
       roomProjects: "Proyectos",
       roomArchive: "Archivo",
       roomTrajectory: "Comunidad",
@@ -182,6 +193,7 @@
       indexProfileMeta: "Biografía y honores",
       indexResearchMeta: "Líneas principales de investigación",
       indexPublicationsMeta: "Trabajo revisado por pares",
+      indexLiteratureMeta: "Libro y divulgación",
       indexProjectsMeta: "Financiación europea y nacional",
       indexArchiveMeta: "Fotografías",
       indexTrajectoryMeta: "Kizuna Global",
@@ -237,8 +249,15 @@
       prevPage: "Anteriores 10",
       nextPage: "Siguientes 10",
       publicationPages: "Páginas de publicaciones",
-      r4Kicker: "Nivel 04 — Investigación financiada",
-      r4Title: "Proyectos y ayudas",
+      r4Kicker: "Nivel 04 — Literatura",
+      r4Title: "Literatura y obras derivadas",
+      literatureLede: "Obras literarias, ensayos y materiales divulgativos nacidos de la actividad social, psicoeducativa y cultural de los miembros de Kizuna Global.",
+      literatureFeatured: "Obra destacada",
+      literatureBy: "Autor",
+      literatureAmazon: "Ver y adquirir en Amazon",
+      literatureKizuna: "Kizuna Global",
+      r5Kicker: "Nivel 05 — Investigación financiada",
+      r5Title: "Proyectos y ayudas",
       projectFilterLabel: "Filtrar proyectos",
       filterAllProjects: "Todos los proyectos",
       filterEu: "Europeos",
@@ -253,18 +272,18 @@
       repoBrowse: "Ver todos los repositorios",
       repoOpen: "Abrir repositorio",
       repoStars: "estrellas",
-      r5Kicker: "Nivel 05 — Archivo visual",
-      r5Title: "Fotografías",
+      r6Kicker: "Nivel 06 — Archivo visual",
+      r6Title: "Fotografías",
       openImage: "Abrir imagen",
       closeImage: "Cerrar imagen",
       previousImage: "Imagen anterior",
       nextImage: "Imagen siguiente",
-      r6Kicker: "Nivel 06 — Comunidad",
-      r6Title: "Kizuna Global",
+      r7Kicker: "Nivel 07 — Comunidad",
+      r7Title: "Kizuna Global",
       kizunaKicker: "Colaboración con una entidad sin ánimo de lucro",
       visitKizuna: "Visitar kizunaglobal.org",
-      r7Kicker: "Nivel 07 — Contacto",
-      r7Title: "Hablemos",
+      r8Kicker: "Nivel 08 — Contacto",
+      r8Title: "Hablemos",
       directEmail: "Correo directo",
       copyEmail: "Copiar dirección",
       sendEmail: "Abrir aplicación de correo",
@@ -603,6 +622,52 @@
           </details>
         </article>`;
     }).join("");
+  }
+
+  /* =========================================================
+     RENDER — LITERATURE
+     ========================================================= */
+  function renderLiterature() {
+    const host = $("#literatureList");
+    if (!host || !Array.isArray(siteData.literature)) return;
+    const dict = t();
+    const arrow = `<span aria-hidden="true">↗</span>`;
+    const newTab = `<span class="visually-hidden"> (${isEn() ? "opens in a new tab" : "se abre en una pestaña nueva"})</span>`;
+
+    host.innerHTML = siteData.literature.map((book, i) => `
+      <article class="book reveal" style="--i:${i}">
+        <a class="book__cover" href="${book.amazonUrl}" target="_blank" rel="noopener noreferrer"
+          aria-label="${book.title} — ${dict.literatureAmazon}">
+          <img src="${book.cover}" alt="${book.title} — ${book.author}" width="${book.coverWidth}" height="${book.coverHeight}" loading="lazy" decoding="async">
+          ${newTab}
+        </a>
+        <div class="book__body">
+          <div class="book__tags">
+            <span class="book__badge">${dict.literatureFeatured}</span>
+            <span class="book__cat">${isEn() ? book.categoryEn : book.categoryEs}</span>
+          </div>
+          <h3 class="book__title">${book.title}</h3>
+          <p class="book__author">${dict.literatureBy}: <strong>${book.author}</strong></p>
+          <p class="book__desc">${isEn() ? book.descEn : book.descEs}</p>
+          <div class="book__proceeds">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.2l7.8-7.7 1-1.1a5.5 5.5 0 0 0 0-7.8Z" />
+            </svg>
+            <p>${isEn() ? book.proceedsEn : book.proceedsEs}</p>
+          </div>
+          <div class="book__actions">
+            <a class="btn btn--solid" href="${book.amazonUrl}" target="_blank" rel="noopener noreferrer">
+              ${dict.literatureAmazon}${arrow}${newTab}
+            </a>
+            <a class="btn btn--ghost" href="${book.kizunaUrl}" target="_blank" rel="noopener noreferrer">
+              ${dict.literatureKizuna}${arrow}${newTab}
+            </a>
+          </div>
+        </div>
+      </article>
+    `).join("");
+
+    initReveal();
   }
 
   /* =========================================================
@@ -1014,6 +1079,7 @@
     renderResearch();
     renderScholarStats();
     renderPublications();
+    renderLiterature();
     renderProjects();
     renderRepoTree();
     renderGallery();

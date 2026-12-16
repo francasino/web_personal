@@ -14,6 +14,10 @@
 - Cognitive Security & AI (misinformation defense, adversarial ML, LLM security)
 - Privacy-Enhancing Technologies & Recommender Systems
 
+## Literature
+
+- *La Salud Mental de los Vampiros* — literary work by Fran Casino on emotional well-being, psychological burnout and mental health. All proceeds from the book go entirely to the social work carried out by Kizuna Global. [View on Amazon](https://www.amazon.es/SALUD-MENTAL-LOS-VAMPIROS/dp/B0HTQSHJH1/ref=tmm_pap_swatch_0#detailBullets_feature_div)
+
 ## Bibliometrics (Google Scholar, December 2026)
 
 - Citations: 9,470+

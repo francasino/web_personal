@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://francasino.org/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -30,6 +30,11 @@
       <image:loc>https://francasino.org/assets/ursi.jpg</image:loc>
       <image:title>Dr. Fran Casino — URSI 2025, Tarragona</image:title>
       <image:caption>CONDOR project team at the URSI National Symposium in Tarragona.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://francasino.org/assets/book-salud-mental-vampiros.jpg</image:loc>
+      <image:title>La Salud Mental de los Vampiros — Fran Casino</image:title>
+      <image:caption>Cover of the book La Salud Mental de los Vampiros by Fran Casino. All proceeds go entirely to the social work carried out by Kizuna Global.</image:caption>
     </image:image>
   </url>
 </urlset>
