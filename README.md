@@ -95,7 +95,12 @@ No build step is required.
 
 ## Deployment
 
-Pushing to `main` triggers `.github/workflows/deploy.yml`, which publishes the repository root to GitHub Pages at <https://francasino.org/>. Enable **Settings → Pages → Source: GitHub Actions** once per repository.
+Pushing to `main` triggers `.github/workflows/deploy.yml`, which publishes the repository root to GitHub Pages at <https://francasino.org/>. Enable **Settings → Pages → Source: GitHub Actions** once per repository. `CNAME` pins the custom domain `francasino.org`.
+
+## SEO and crawlers
+
+- `index.html` carries the title, description, canonical/Open Graph/Twitter tags and the Person / WebSite / ProfilePage / ItemList / Book JSON-LD graph directly in `<head>`; `robots.txt` and `sitemap.xml` live at the repository root.
+- Key content (bio, research lines, all 30 publications, book, projects, repositories, photographs, Kizuna Global, profile links) is also written statically into `index.html`, so crawlers that do not execute JavaScript can still read it. `js/main.js` replaces those containers on load with the same data from `js/data.js`. When publications, projects or other content in `js/data.js` change, mirror the change in the static markup in `index.html`.
 
 ## Photography
 
