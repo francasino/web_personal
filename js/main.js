@@ -28,6 +28,7 @@
     search: "",
     category: "all",
     programme: "all",
+    projectTopic: "all",
     pubPage: 0,
     galleryIndex: 0,
     lastFocus: null,
@@ -134,13 +135,29 @@
       literatureKizuna: "Kizuna Global",
       r5Kicker: "Level 05 — Funded research",
       r5Title: "Projects & grants",
-      projectFilterLabel: "Filter projects",
-      filterAllProjects: "All projects",
-      filterEu: "European",
-      filterNational: "National",
+      projectsIntro: "Competitive European (Horizon Europe, Horizon 2020, EU Security, FP7), Spanish national, and Catalan (AGAUR SGR, RecerCaixa) R&D projects—totalling over €20M in European consortia and €350k+ in national and regional funding. Filter below by programme or thematic area, followed by the complete directory including European COST Actions.",
+      projectFilterLabel: "Filter projects by programme",
+      filterAllProjects: "All programmes",
+      filterEu: "European (EU)",
+      filterNational: "National & Catalan",
+      projectTopicFilterLabel: "Filter projects by topic",
+      filterTopicAll: "All topics",
+      filterTopicCyber: "Cybersecurity & Forensics",
+      filterTopicHealth: "Health & Accessibility",
+      filterTopicPrivacy: "Privacy & Governance",
+      filterTopicAiSafety: "AI, Cognitive & Safety",
+      badgeEu: "EU",
+      badgeNational: "National",
+      badgeCost: "COST Action",
+      topicLabels: {
+        cybersecurity: "Cybersecurity & Forensics",
+        health: "Health & Accessibility",
+        privacy: "Privacy & Governance",
+        "ai-safety": "AI, Cognitive & Safety"
+      },
       visitProject: "Project site",
-      fullPortfolio: "Complete portfolio",
-      fullPortfolioNote: "Additional projects and COST actions",
+      fullPortfolio: "Complete project directory",
+      fullPortfolioNote: "All 22 funded projects & 3 COST Actions (EU · National · COST)",
       resourcesKicker: "Open repositories",
       resourcesTitle: "Repository tree",
       repoIntro: "Every branch links to public code, data or prototypes on GitHub. Start at the root to browse all repositories.",
@@ -258,13 +275,29 @@
       literatureKizuna: "Kizuna Global",
       r5Kicker: "Nivel 05 — Investigación financiada",
       r5Title: "Proyectos y ayudas",
-      projectFilterLabel: "Filtrar proyectos",
-      filterAllProjects: "Todos los proyectos",
-      filterEu: "Europeos",
-      filterNational: "Nacionales",
+      projectsIntro: "Proyectos competitivos de I+D europeos (Horizon Europe, Horizon 2020, EU Security, FP7), nacionales y catalanes (AGAUR SGR, RecerCaixa)—superando los 20 M€ en consorcios europeos y más de 350.000 € en financiación nacional y autonómica. Filtra por programa o temática y consulta abajo el directorio completo con las acciones COST.",
+      projectFilterLabel: "Filtrar proyectos por programa",
+      filterAllProjects: "Todos los programas",
+      filterEu: "Europeos (UE)",
+      filterNational: "Nacionales y Cataluña",
+      projectTopicFilterLabel: "Filtrar proyectos por temática",
+      filterTopicAll: "Todas las temáticas",
+      filterTopicCyber: "Ciberseguridad y Forense",
+      filterTopicHealth: "Salud y Accesibilidad",
+      filterTopicPrivacy: "Privacidad y Gobernanza",
+      filterTopicAiSafety: "IA, Cognitiva y Seguridad",
+      badgeEu: "UE",
+      badgeNational: "Nacional",
+      badgeCost: "Acción COST",
+      topicLabels: {
+        cybersecurity: "Ciberseguridad y Forense",
+        health: "Salud y Accesibilidad",
+        privacy: "Privacidad y Gobernanza",
+        "ai-safety": "IA, Cognitiva y Seguridad"
+      },
       visitProject: "Sitio del proyecto",
-      fullPortfolio: "Portafolio completo",
-      fullPortfolioNote: "Proyectos adicionales y acciones COST",
+      fullPortfolio: "Directorio completo de proyectos",
+      fullPortfolioNote: "Los 22 proyectos financiados y 3 acciones COST (UE · Nacional · COST)",
       resourcesKicker: "Repositorios abiertos",
       resourcesTitle: "Árbol de repositorios",
       repoIntro: "Cada rama enlaza con código, datos o prototipos públicos en GitHub. Empieza en la raíz para ver todos los repositorios.",
@@ -673,18 +706,46 @@
   /* =========================================================
      RENDER — PROJECTS, REPOSITORIES
      ========================================================= */
+  function matchesProjectFilters(p) {
+    const progOk = state.programme === "all" || p.programme === state.programme;
+    const topicOk = state.projectTopic === "all" || (p.topics && p.topics.includes(state.projectTopic)) || p.topic === state.projectTopic;
+    return progOk && topicOk;
+  }
+
   function renderProjects() {
     const dict = t();
-    const filtered = siteData.projects.filter((p) => state.programme === "all" || p.programme === state.programme);
+    const filtered = siteData.projects.filter(matchesProjectFilters);
     const grid = $("#projectsGrid");
+    const summaryEl = $("#projectsSummary");
+    if (summaryEl) {
+      const euCount = filtered.filter((p) => p.programme === "eu").length;
+      const natCount = filtered.filter((p) => p.programme === "national").length;
+      summaryEl.textContent = isEn()
+        ? `Showing ${filtered.length} of ${siteData.projects.length} funded projects (${euCount} European · ${natCount} National)`
+        : `Mostrando ${filtered.length} de ${siteData.projects.length} proyectos financiados (${euCount} europeos · ${natCount} nacionales)`;
+    }
 
-    grid.innerHTML = filtered.map((p, i) => `
-      <article class="project reveal" style="--i:${i}">
+    if (!filtered.length) {
+      grid.innerHTML = `<p class="projects__empty muted">${isEn() ? "No projects match the selected filters." : "Ningún proyecto coincide con los filtros seleccionados."}</p>`;
+    } else {
+      grid.innerHTML = filtered.map((p, i) => {
+        const isEu = p.programme === "eu";
+        const progClass = isEu ? "project--eu" : "project--national";
+        const progBadge = isEu ? dict.badgeEu : dict.badgeNational;
+        const topicLabel = (dict.topicLabels && dict.topicLabels[p.topic]) || p.topic;
+        return `
+      <article class="project ${progClass} reveal" data-topic="${p.topic}" style="--i:${i}">
         <div class="project__top">
-          <span class="project__type">${p.type}</span>
-          <span>${p.period}</span>
+          <div class="project__badges">
+            <span class="project__prog project__prog--${p.programme}">${progBadge}</span>
+            <span class="project__type">${p.type}</span>
+          </div>
+          <span class="project__period">${p.period}</span>
         </div>
-        <h3 class="project__code">${p.code}</h3>
+        <div class="project__head-row">
+          <h3 class="project__code">${p.code}</h3>
+          <span class="project__topic project__topic--${p.topic}">${topicLabel}</span>
+        </div>
         <p class="project__title">${isEn() ? p.titleEn : p.titleEs}</p>
         <p class="project__desc">${isEn() ? p.descEn : p.descEs}</p>
         <ul class="project__tags" aria-label="Topics">
@@ -696,32 +757,59 @@
             ${dict.visitProject} <span aria-hidden="true">↗</span>
           </a>
         </div>
-      </article>
-    `).join("");
+      </article>`;
+      }).join("");
+    }
 
     renderArchiveList();
     initReveal();
   }
 
   function renderArchiveList() {
-    const filtered = siteData.projectArchive.filter(
-      (p) => state.programme === "all" || p.programme === state.programme
-    );
+    const dict = t();
+    const allItems = [
+      ...siteData.projects.map((p) => ({
+        code: p.code,
+        grant: p.grant,
+        type: p.type,
+        programme: p.programme,
+        isCost: false,
+        topic: p.topic,
+        topics: p.topics,
+        url: p.url
+      })),
+      ...siteData.projectArchive
+    ];
+    const filtered = allItems.filter(matchesProjectFilters);
     const list = $("#projectArchive");
     if (!list) return;
     if (!filtered.length) {
-      list.innerHTML = "";
+      list.innerHTML = `<li class="archive-item archive-item--empty">${isEn() ? "No projects match the selected filters." : "Ningún proyecto coincide con los filtros."}</li>`;
       return;
     }
     list.innerHTML = filtered.map((p) => {
+      const progBadge = p.isCost
+        ? `<span class="archive-badge archive-badge--cost">${dict.badgeCost}</span>`
+        : p.programme === "eu"
+          ? `<span class="archive-badge archive-badge--eu">${dict.badgeEu}</span>`
+          : `<span class="archive-badge archive-badge--national">${dict.badgeNational}</span>`;
+      const topicLabel = (dict.topicLabels && dict.topicLabels[p.topic]) || p.topic || "";
+      const topicBadge = topicLabel
+        ? `<span class="archive-topic archive-topic--${p.topic}">${topicLabel}</span>`
+        : "";
       const inner = `
-        <span class="archive-item__code">${p.code}</span>
+        <span class="archive-item__main">
+          <span class="archive-item__code">${p.code}</span>
+          ${progBadge}
+          ${topicBadge}
+        </span>
         <span class="archive-item__grant">${p.grant}</span>
         <span class="archive-item__type">${p.type}</span>
       `;
+      const itemClass = p.isCost ? "archive-item archive-item--cost" : `archive-item archive-item--${p.programme}`;
       if (p.url) {
         return `
-          <li class="archive-item">
+          <li class="${itemClass}">
             <a class="archive-item__link" href="${p.url}" target="_blank" rel="noopener noreferrer">
               ${inner}
               <span class="archive-item__arrow" aria-hidden="true">↗</span>
@@ -730,7 +818,7 @@
           </li>`;
       }
       return `
-        <li class="archive-item">
+        <li class="${itemClass}">
           <div class="archive-item__static">${inner}</div>
         </li>`;
     }).join("");
@@ -1337,6 +1425,18 @@
       btn.addEventListener("click", () => {
         state.programme = btn.dataset.programme;
         $$(".chip[data-programme]").forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle("is-active", active);
+          b.setAttribute("aria-pressed", String(active));
+        });
+        renderProjects();
+      });
+    });
+
+    $$(".chip[data-project-topic]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.projectTopic = btn.dataset.projectTopic;
+        $$(".chip[data-project-topic]").forEach((b) => {
           const active = b === btn;
           b.classList.toggle("is-active", active);
           b.setAttribute("aria-pressed", String(active));
